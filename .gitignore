@@ -1,0 +1,79 @@
+# ============================================================
+#  SECRETS / CREDENTIALS  — NEVER COMMIT
+# ============================================================
+.env
+*.env
+.env.*
+!.env.example
+**/trading_state.json
+**/journal.jsonl
+**/journal_*.jsonl
+**/*token*.json
+**/*secret*
+
+# ============================================================
+#  PRIVATE NOTES
+# ============================================================
+.claude/
+MEMORY.md
+
+# ============================================================
+#  DATA  (large / third-party redistribution-restricted)
+# ============================================================
+data/
+*.parquet
+*.csv.gz
+*.h5
+
+# ============================================================
+#  NOT PART OF THIS PORTFOLIO
+# ============================================================
+# Deep-RL research project (separate, negative-result experiment)
+strategies/ppo_trader/
+ppo_summary.html
+
+# Parked / experimental strategies (portfolio ships the 3 validated ones)
+strategies/orb15/
+strategies/orb_zarattini/
+strategies/volprofile_meanrev/
+strategies/va_breakout/
+strategies/gap_fade/
+strategies/gold_trend/
+strategies/liq_sweep/
+strategies/ict_session/
+strategies/intraday_momentum/
+strategies/ema_cross/
+
+# Legacy VWAP cloud prototype (superseded by live/)
+strategies/vwap_dev/cloud/
+
+# Live one-off diagnostic scripts (repo ships the core bot only)
+live/diag_*.py
+live/deals.py
+live/positions.py
+live/spec_dump.py
+live/list_symbols.py
+live/test_order.py
+live/btc_spec.py
+live/get_accounts.py
+
+# ============================================================
+#  PYTHON / ENV / OS
+# ============================================================
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+rl_venv/
+.ipynb_checkpoints/
+.pytest_cache/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# scratch
+*.tmp
+scratch/

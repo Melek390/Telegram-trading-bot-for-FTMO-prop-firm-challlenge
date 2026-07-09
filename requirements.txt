@@ -1,0 +1,14 @@
+# Core
+pandas>=2.0
+numpy>=1.24
+pyarrow>=14.0          # parquet I/O
+
+# Data fetching
+requests>=2.31         # Binance klines (crypto momentum)
+yfinance>=0.2.40       # daily equity/FX data (IBS mean-reversion)
+
+# Live execution (cTrader Open API bot + Telegram)
+ctrader-open-api>=0.9.2
+twisted>=23.10
+protobuf>=4.25
+python-dotenv>=1.0     # loads credentials from .env (never committed)
